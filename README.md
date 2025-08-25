@@ -1,5 +1,4 @@
 # Projeto-Cat-logo-de-Produtos
-Projeto Catálogo de Produtos
 📦 Catálogo de Produtos
 O sistema permite gerenciar um catálogo de produtos através de uma interface web (Vue.js) integrada a uma API RESTful (Laravel) com banco de dados relacional.
 
