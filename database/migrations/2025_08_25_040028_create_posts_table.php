@@ -15,6 +15,8 @@ return new class extends Migration
             $table->id();
             $table->string("title");
             $table->text("body");
+            $table->text('mark'); 
+            $table->decimal('price', 10, 2); 
             $table->timestamps();
         });
     }

@@ -9,14 +9,16 @@ import { Button } from '@/components/ui/button';
 
 const breadcrumbs: BreadcrumbItem[] = [
     {
-        title: 'Post Create',
+        title: 'Criar novo Produto',
         href: '/posts/create',
     },
 ];
 
 const form = useForm({
     title: "",
-    body: ""
+    body: "",
+    mark: "",
+    price: ""
 })
 
 function submit() {
@@ -43,26 +45,48 @@ function submit() {
 
         <form @submit.prevent="submit">
             <div class="grid gap-2 mb-4 mt-4 ml-4">
-                <Label for="title">Title</Label>
+                <Label for="title">Nome do Produto</Label>
                 <Input
                     id="title"
                     type="text"
                     class="mt-1 block w-full"
                     v-model="form.title"
-                    placeholder="Title"
+                    placeholder="Nome do Produto"
                 />
                 <InputError class="mt-2" :message="form.errors.title" />
             </div>
             <div class="grid gap-2 mt-4 mb-4 ml-4">
-                <Label for="body">Body</Label>
+                <Label for="body">Descrição</Label>
                 <textarea
                     id="body"
                     type="text"
                     class="mt-1 block w-full flex h-15 w-full min-w-0 rounded-md border bg-transparent px-3 py-1 text-base shadow-xs transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm','focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px]','aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive"
                     v-model="form.body"
-                    placeholder="Title"
+                    placeholder="Descrição do Produto"
                 ></textarea>
                 <InputError class="mt-2" :message="form.errors.body" />
+            </div>
+            <div class="grid gap-2 mb-4 mt-4 ml-4">
+                <Label for="mark">Marca do Produto</Label>
+                <Input
+                    id="mark"
+                    type="text"
+                    class="mt-1 block w-full"
+                    v-model="form.mark"
+                    placeholder="Marca do Produto"
+                />
+                <InputError class="mt-2" :message="form.errors.mark" />
+            </div>
+            <div class="grid gap-2 mb-4 mt-4 ml-4">
+                <Label for="price">Preço do Produto</Label>
+                <Input
+                    id="price"
+                    type="number"
+                    class="mt-1 block w-full"
+                    v-model="form.price"
+                    placeholder="Preço do Produto"
+                />
+                <InputError class="mt-2" :message="form.errors.price" />
             </div>
 
             <div class="flex items-center gap-4 mt-4 mb-4 ml-4">

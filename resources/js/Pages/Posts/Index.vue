@@ -58,6 +58,8 @@ function deleteItem(id){
                     <th scope="col" class="px-6 py-3">ID</th>
                     <th scope="col" class="px-6 py-3">Titulo</th>
                     <th scope="col" class="px-6 py-3">Descrição</th>
+                    <th scope="col" class="px-6 py-3">Marca</th>
+                    <th scope="col" class="px-6 py-3">Preço</th>
                     <th scope="col" class="px-6 w-70 py-3" style="width: 250px;">Ações</th>
                 </tr>
             </thead>
@@ -66,6 +68,8 @@ function deleteItem(id){
                     <td class="px-6 py-2 font-medium text-gray-900 dark:text-white">{{ post.id }}</td>
                     <td class="px-6 py-2 text-gray-600 dark:text-gray-300">{{ post.title }}</td>
                     <td class="px-6 py-2 text-gray-600 dark:text-gray-300">{{ post.body }}</td>
+                    <td class="px-6 py-2 text-gray-600 dark:text-gray-300">{{ post.mark }}</td>
+                    <td class="px-6 py-2 text-gray-600 dark:text-gray-300">{{ post.price }}</td>
                     <td class="px-6 py-2">
                         <Link :href="`/posts/${post.id}/edit`" class="cursor-pointer px-3 py-2 text-xs font-medium text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
                             Editar

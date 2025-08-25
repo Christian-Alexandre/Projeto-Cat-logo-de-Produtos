@@ -10,7 +10,7 @@ import AppLogo from './AppLogo.vue';
 
 const mainNavItems: NavItem[] = [
     {
-        title: 'Catalago de Produtos',
+        title: 'Catálogo de Produtos',
         href: '/dashboard',
         icon: LayoutGrid,
     },

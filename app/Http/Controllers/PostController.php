@@ -34,12 +34,16 @@ class PostController extends Controller
     {
         $request ->validate([
             'title' => 'required',
-            'body' => 'required',   
+            'body' => 'required',
+            'mark' => 'required',
+            'price' => 'required',  
         ]);
 
         Post::create([
             "title" => $request->title,
             "body" => $request->body,
+            "mark" => $request->mark,
+            "price" => $request->price,
         ]);
 
         return redirect()->route("posts.index");
@@ -71,12 +75,16 @@ class PostController extends Controller
     {
         $request ->validate([
             'title' => 'required',
-            'body' => 'required',   
+            'body' => 'required',
+            'mark' => 'required',
+            'price' => 'required',
         ]);
 
         $post = Post::find($id);
         $post->title = $request->title;
         $post->body = $request->body;
+        $post->mark = $request->mark;
+        $post->price = $request->price;
         $post->save();
 
         return redirect()->route("posts.index");
